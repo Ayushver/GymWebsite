@@ -1,15 +1,16 @@
 import { Component } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { FormsModule } from '@angular/forms';
+import { RouterLink } from '@angular/router';
 
 type Plan = { name: string; price: number; description: string };
 
 @Component({
   selector: 'app-home',
   standalone: true,
-  imports: [CommonModule, FormsModule],
+  imports: [CommonModule, FormsModule, RouterLink],
   template: `
-  <nav><a class="brand" href="#">IRONREIGN</a><div><a href="#floor">The floor</a><a href="#plans">Membership</a><a routerLink="/dashboard" href="/dashboard">Dashboard</a></div></nav>
+  <nav><a class="brand" href="#">IRONREIGN</a><div><a href="#floor">The floor</a><a href="#plans">Membership</a><a routerLink="/dashboard">Dashboard</a></div></nav>
   <main>
     <header class="hero">
       <div class="hero-art" aria-hidden="true"><div class="athlete">IRON</div><div class="weight">70 KG</div></div>
