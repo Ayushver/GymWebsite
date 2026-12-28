@@ -1,0 +1,1 @@
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:20px}body{margin:0;background:#080808;color:#f2f0ec;font-family:Barlow,Arial,sans-serif}button,input,select{font:inherit}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #ff5a00;outline-offset:3px}::selection{background:#ff5a00;color:#000}
