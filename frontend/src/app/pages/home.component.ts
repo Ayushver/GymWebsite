@@ -24,8 +24,8 @@ type Plan = { name: string; price: number; description: string };
       <div class="hero-media" aria-hidden="true">
         <iframe
           class="hero-video"
-          src="https://www.youtube-nocookie.com/embed/VpPJcZi-iw0?autoplay=1&amp;mute=1&amp;controls=0&amp;loop=1&amp;playlist=VpPJcZi-iw0&amp;playsinline=1&amp;rel=0&amp;modestbranding=1"
-          title="Muted bodybuilding training motivation video"
+          src="https://www.youtube-nocookie.com/embed/VBbKcQMZQnw?autoplay=1&amp;mute=1&amp;controls=0&amp;loop=1&amp;playlist=VBbKcQMZQnw&amp;playsinline=1&amp;rel=0&amp;modestbranding=1&amp;start=0&amp;end=6"
+          title="Six-second muted Mr. Olympia champions motivation montage"
           allow="autoplay; encrypted-media; picture-in-picture"
           referrerpolicy="strict-origin-when-cross-origin">
         </iframe>
@@ -41,7 +41,7 @@ type Plan = { name: string; price: number; description: string };
           <a class="btn ghost" href="#floor">EXPLORE THE GYM</a>
         </div>
       </div>
-      <span class="video-note">MUTE ON · TRAIN HARD</span>
+      <span class="video-note">MR. OLYMPIA LEGENDS · MUTE ON</span>
     </header>
 
     <div class="ticker">HEAVY DUMBBELLS ◆ REAL COACHING ◆ NO SHORTCUTS ◆&nbsp; HEAVY DUMBBELLS ◆ REAL COACHING ◆ NO SHORTCUTS ◆</div>
